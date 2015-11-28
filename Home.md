@@ -5,6 +5,13 @@
 отображать температуру.
 
 Несколько скриншотов из приложения:
+![](https://pp.vk.me/c627223/v627223446/35464/3tck2Umcd_A.jpg)
+![](https://pp.vk.me/c627223/v627223446/3546e/GsoAkhuT37c.jpg)
+![](https://pp.vk.me/c627223/v627223446/35478/fsTxRjn4alA.jpg)
+![](https://pp.vk.me/c627223/v627223446/35482/Uckim-IkpFM.jpg)
+![](https://pp.vk.me/c627223/v627223446/3548c/IcP29jLlFJg.jpg)
+![](https://pp.vk.me/c627223/v627223446/35496/YREz7d2D2aw.jpg)
+![](https://pp.vk.me/c627223/v627223446/354a0/_ZxMcA6JOqI.jpg)
 
 Программу создал:
 Хантимерян Михаил,
